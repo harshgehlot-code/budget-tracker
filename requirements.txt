@@ -1,0 +1,6 @@
+# Budget Tracker Requirements
+# This application uses only Python standard library modules
+# No external dependencies required
+
+# Python version requirement
+python>=3.6 
